@@ -1,0 +1,26 @@
+---
+title: "Building Fast Interfaces in Next.js"
+date: "2026-04-10"
+slug: "building-fast-nextjs-interfaces"
+tags: ["Next.js", "Performance", "Frontend"]
+excerpt: "Practical techniques to keep your Next.js interfaces responsive while scaling feature complexity."
+coverImage: "/blog/nextjs-performance.jpg"
+---
+
+Modern frontend performance is less about one silver bullet and more about many small, deliberate choices.
+
+## Start with component boundaries
+
+Break large views into focused components so you can:
+
+- control re-renders
+- isolate expensive logic
+- keep the code easier to reason about
+
+## Be intentional with loading states
+
+Use lightweight skeleton states and stream content where possible. Good loading UX often matters as much as raw milliseconds.
+
+## Measure before optimizing
+
+Profiling first helps you avoid premature optimization and focus on actual bottlenecks.
